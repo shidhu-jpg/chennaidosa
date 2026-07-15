@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chennai Dosa Plaza — Delicious Multi-Cuisine Dining Experience</title>
+  <meta name="description" content="Chennai Dosa Plaza — Authentic Indian & multi-cuisine restaurant. Delicious Multi-Cuisine Dining Experience. Order on WhatsApp for delivery or dine-in.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Announcement Bar -->
+  <div class="announcement-bar" role="banner" aria-label="Promotions">
+    <div class="announcement-track">
+      <span>🍽️ Now taking table bookings</span>
+      <span>🛵 Free delivery above ₹300</span>
+      <span>📞 Order directly on WhatsApp</span>
+      <span>🍽️ Now taking table bookings</span>
+      <span>🛵 Free delivery above ₹300</span>
+      <span>📞 Order directly on WhatsApp</span>
+      <span>🍽️ Now taking table bookings</span>
+      <span>🛵 Free delivery above ₹300</span>
+      <span>📞 Order directly on WhatsApp</span>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navbar" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">Chennai Dosa Plaza</a>
+
+      <div class="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="#story">Our Story</a>
+        <a href="#location">Contact</a>
+      </div>
+
+      <a href="tel:+918757196238" class="nav-phone" aria-label="Call us">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        +91 87571 96238
+      </a>
+
+      <button class="nav-mobile-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" role="navigation" aria-label="Mobile navigation">
+    <a href="index.html" class="active">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="#story" onclick="closeMobileMenu()">Our Story</a>
+    <a href="#location" onclick="closeMobileMenu()">Contact</a>
+    <a href="tel:+918757196238" class="mobile-menu-phone">📞 +91 87571 96238</a>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-bg" style="opacity: 0.2; background-image: url('https://kombai-assets.b-cdn.net/generated_assets/d9c5488f-0a34-419d-8553-9b1a4bd800c2/c3996948afac43998d484f85bc7e3e54.jpg'); background-size: cover; background-position: center;">
+    </div>
+
+    <div class="container hero-content">
+      <div class="hero-badge">✨ Multi-Cuisine Dining</div>
+      <h1>Chennai Dosa Plaza</h1>
+      <p class="hero-tagline">Delicious Multi-Cuisine Dining Experience. Where every meal tastes like a celebration.</p>
+      <div class="hero-ctas">
+        <a href="menu.html" class="btn btn-primary">Explore Menu</a>
+        <a href="https://wa.me/918757196238?text=Hi%20Chennai%20Dosa%20Plaza%2C%20I%27d%20like%20to%20place%20an%20order" class="btn btn-outline-gold" target="_blank" rel="noopener">Order on WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Dishes -->
+  <section class="section" id="signatures">
+    <div class="container">
+      <span class="eyebrow">Our Signatures</span>
+      <h2 class="section-title">Dishes Our Regulars Swear By</h2>
+      <p class="section-subtitle">The plates that keep people coming back — tried, tested, and loved.</p>
+
+      <div class="dishes-grid">
+        <!-- Card 1 -->
+        <a href="menu.html#main-course-veg" class="dish-card">
+          <div class="dish-card-img">
+            <img src="https://kombai-assets.b-cdn.net/generated_assets/d9c5488f-0a34-419d-8553-9b1a4bd800c2/13f2338d235e46349c5e2f6c9a69fee7.jpg" alt="Paneer Butter Masala — creamy tomato gravy with soft paneer cubes" loading="lazy">
+            <span class="dish-type-dot veg" aria-label="Vegetarian"></span>
+            <span class="chef-special-badge">★ Special</span>
+          </div>
+          <div class="dish-card-body">
+            <h3 class="dish-card-name">Paneer Butter Masala</h3>
+            <p class="dish-card-desc">Soft paneer in rich, creamy tomato-gravy — a classic favorite.</p>
+            <div class="dish-card-footer">
+              <span class="dish-card-price">₹199</span>
+              <span class="dish-card-link">View on Menu →</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Card 2 -->
+        <a href="menu.html#non-veg-specialities" class="dish-card">
+          <div class="dish-card-img">
+            <img src="https://kombai-assets.b-cdn.net/generated_assets/d9c5488f-0a34-419d-8553-9b1a4bd800c2/fd0784e8499f4a0f8af295bc76e5e17a.jpg" alt="Chicken Biryani — fragrant basmati rice layered with spiced chicken" loading="lazy">
+            <span class="dish-type-dot nonveg" aria-label="Non-Vegetarian"></span>
+          </div>
+          <div class="dish-card-body">
+            <h3 class="dish-card-name">Chicken Biryani</h3>
+            <p class="dish-card-desc">Dum-style basmati layered with tender chicken, saffron, and aromatic spices.</p>
+            <div class="dish-card-footer">
+              <span class="dish-card-price">₹250</span>
+              <span class="dish-card-link">View on Menu →</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Card 3 -->
+        <a href="menu.html#non-veg-specialities" class="dish-card">
+          <div class="dish-card-img">
+            <img src="https://kombai-assets.b-cdn.net/generated_assets/d9c5488f-0a34-419d-8553-9b1a4bd800c2/7f6226a4efd64fa1b8bf2ce2e8f1f6e0.jpg" alt="Chicken Chilli — crispy chicken tossed in spicy sauce" loading="lazy">
+            <span class="dish-type-dot nonveg" aria-label="Non-Vegetarian"></span>
+            <span class="chef-special-badge">★ Popular</span>
+          </div>
+          <div class="dish-card-body">
+            <h3 class="dish-card-name">Chicken Chilli</h3>
+            <p class="dish-card-desc">Crispy chicken pieces tossed in a tangy and fiery Indo-Chinese sauce.</p>
+            <div class="dish-card-footer">
+              <span class="dish-card-price">₹200</span>
+              <span class="dish-card-link">View on Menu →</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Card 4 -->
+        <a href="menu.html#roti-paratha" class="dish-card">
+          <div class="dish-card-img">
+            <img src="https://kombai-assets.b-cdn.net/generated_assets/d9c5488f-0a34-419d-8553-9b1a4bd800c2/8c66262cc2154376b8b79fe9c23c1753.jpg" alt="Aloo Paratha — stuffed potato flatbread" loading="lazy">
+            <span class="dish-type-dot veg" aria-label="Vegetarian"></span>
+          </div>
+          <div class="dish-card-body">
+            <h3 class="dish-card-name">Aloo Paratha</h3>
+            <p class="dish-card-desc">Whole wheat flatbread stuffed with spiced mashed potatoes, served with butter.</p>
+            <div class="dish-card-footer">
+              <span class="dish-card-price">₹40</span>
+              <span class="dish-card-link">View on Menu →</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Card 5 -->
+        <a href="menu.html#combo-thalis" class="dish-card">
+          <div class="dish-card-img">
+            <img src="https://kombai-assets.b-cdn.net/generated_assets/d9c5488f-0a34-419d-8553-9b1a4bd800c2/d3a1273d099843f2bff438c35a0c405c.jpg" alt="Veg Thali — complete vegetarian meal" loading="lazy">
+            <span class="dish-type-dot veg" aria-label="Vegetarian"></span>
+          </div>
+          <div class="dish-card-body">
+            <h3 class="dish-card-name">Veg Thali</h3>
+            <p class="dish-card-desc">A complete balanced meal with dal, seasonal veg, roti, rice, and salad.</p>
+            <div class="dish-card-footer">
+              <span class="dish-card-price">₹100</span>
+              <span class="dish-card-link">View on Menu →</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Card 6 -->
+        <a href="menu.html#non-veg-specialities" class="dish-card">
+          <div class="dish-card-img">
+            <img src="https://kombai-assets.b-cdn.net/generated_assets/d9c5488f-0a34-419d-8553-9b1a4bd800c2/8c9bd0806ecd495d9c62640752955360.jpg" alt="Kadhai Chicken — chicken cooked in traditional wok" loading="lazy">
+            <span class="dish-type-dot nonveg" aria-label="Non-Vegetarian"></span>
+          </div>
+          <div class="dish-card-body">
+            <h3 class="dish-card-name">Kadhai Chicken</h3>
+            <p class="dish-card-desc">Tender chicken pieces cooked with bell peppers and freshly ground kadhai masala.</p>
+            <div class="dish-card-footer">
+              <span class="dish-card-price">₹260</span>
+              <span class="dish-card-link">View on Menu →</span>
+            </div>
+          </div>
+        </a>
+      </div>
+
+      <div class="btn-container-center">
+        <a href="menu.html" class="btn btn-primary btn-xl">Explore Menu</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Strip -->
+  <section class="stats-strip">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <div class="stat-number" data-target="15">0</div>
+          <div class="stat-label">Years of Serving</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" data-target="40">0</div>
+          <div class="stat-label">Dishes on the Menu</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" data-target="10000" data-suffix="+">0</div>
+          <div class="stat-label">Happy Customers</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" data-target="100" data-suffix="%">0</div>
+          <div class="stat-label">Fresh, Every Day</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Our Story -->
+  <section class="section" id="story">
+    <div class="container">
+      <div class="story-grid">
+        <div class="story-text fade-in">
+          <span class="eyebrow">Our Story</span>
+          <h2 class="section-title">A Kitchen That Became a Home</h2>
+          <p>What started as a small multi-cuisine eatery — just authentic recipes and a passion for flavor — has grown into Chennai Dosa Plaza. We didn't plan for fame. We just cooked honest food: the kind without shortcuts, without powdered gravies, without pretending.</p>
+          <p>Today, Chennai Dosa Plaza feeds hundreds every week across dine-in and delivery. But the kitchen still runs the same way it always has — fresh masalas ground each morning, and food that goes from the kitchen to table in seconds. We're still stubborn about quality, and still grateful for every plate that comes back clean.</p>
+          <a href="#location" class="story-link">Get Directions →</a>
+        </div>
+        <div class="story-image fade-in">
+          <img src="images/hero.jpeg" alt="Inside Chennai Dosa Plaza restaurant — warm lighting, busy kitchen, happy diners" loading="lazy" style="width:100%;height:100%;object-fit:cover;">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section" style="background:var(--card);">
+    <div class="container">
+      <span class="eyebrow">What People Say</span>
+      <h2 class="section-title">Words From Our Regulars</h2>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card fade-in">
+          <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p class="testimonial-quote">"The flavors here genuinely remind me of home-style cooking. I've tried a hundred places in Patna — Chennai Dosa Plaza is the only one that feels right."</p>
+          <div class="testimonial-author">Rakesh Kumar</div>
+          <div class="testimonial-location">Patna</div>
+        </div>
+
+        <div class="testimonial-card fade-in">
+          <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p class="testimonial-quote">"We ordered 40 lunch boxes for a family function and everything arrived on time, still hot. The paneer butter masala was the first thing to finish. Absolute lifesaver."</p>
+          <div class="testimonial-author">Priya Singh</div>
+          <div class="testimonial-location">Gaya</div>
+        </div>
+
+        <div class="testimonial-card fade-in">
+          <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p class="testimonial-quote">"My kids are the fussiest eaters alive, but they inhale the butter naan and chicken tikka here. We come every Friday now — it's become our family ritual."</p>
+          <div class="testimonial-author">Amit & Neha Verma</div>
+          <div class="testimonial-location">Muzaffarpur</div>
+        </div>
+
+        <div class="testimonial-card fade-in">
+          <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p class="testimonial-quote">"I've been ordering from Chennai Dosa Plaza three times a week for two years. The quality never drops. That's not a restaurant — that's consistency you can trust."</p>
+          <div class="testimonial-author">Sanjay Gupta</div>
+          <div class="testimonial-location">Bhagalpur</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Occasions / Bulk Orders -->
+  <section class="section">
+    <div class="container">
+      <span class="eyebrow">Bulk Orders & Catering</span>
+      <h2 class="section-title">We Cater to Every Occasion</h2>
+      <p class="section-subtitle">From intimate family dinners to 500-person events — same quality, same love.</p>
+
+      <div class="occasions-grid">
+        <div class="occasion-card fade-in">
+          <div class="occasion-icon">👨‍👩‍👧‍👦</div>
+          <h3>Family Dinners</h3>
+          <p>Reserve a table for the whole family. We'll set up a spread that makes everyone feel at home — including the fussy uncle.</p>
+          <a href="https://wa.me/918757196238?text=Hi%20Chennai%20Dosa%20Plaza%2C%20I%27d%20like%20to%20book%20a%20table%20for%20a%20family%20dinner." class="btn btn-primary btn-sm" target="_blank" rel="noopener">Enquire on WhatsApp</a>
+        </div>
+
+        <div class="occasion-card fade-in">
+          <div class="occasion-icon">🎉</div>
+          <h3>Party Orders</h3>
+          <p>Birthday, anniversary, or just because — we'll pack enough flavour to make your party unforgettable.</p>
+          <a href="https://wa.me/918757196238?text=Hi%20Chennai%20Dosa%20Plaza%2C%20I%27d%20like%20to%20enquire%20about%20a%20party%20order." class="btn btn-primary btn-sm" target="_blank" rel="noopener">Enquire on WhatsApp</a>
+        </div>
+
+        <div class="occasion-card fade-in">
+          <div class="occasion-icon">🏢</div>
+          <h3>Corporate Catering</h3>
+          <p>Lunch meetings, team events, or daily office meals — reliable catering that your team will actually look forward to.</p>
+          <a href="https://wa.me/918757196238?text=Hi%20Chennai%20Dosa%20Plaza%2C%20I%27m%20interested%20in%20corporate%20catering%20services." class="btn btn-primary btn-sm" target="_blank" rel="noopener">Enquire on WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Location & Hours -->
+  <section class="section" id="location" style="background:var(--card);">
+    <div class="container">
+      <span class="eyebrow">Find Us</span>
+      <h2 class="section-title">Visit or Order In</h2>
+
+      <div class="location-grid">
+        <div class="fade-in">
+          <div class="map-placeholder">
+            <span>📍 Map — 123 Main Road, Near Gandhi Maidan, Patna, Bihar 800001</span>
+          </div>
+          <div class="location-buttons" style="margin-top:20px;">
+            <a href="https://wa.me/918757196238?text=Hi%20Chennai%20Dosa%20Plaza%2C%20I%27d%20like%20to%20place%20an%20order" class="btn btn-whatsapp btn-sm" target="_blank" rel="noopener">Order on WhatsApp</a>
+            <a href="tel:+918757196238" class="btn btn-primary btn-sm">📞 Call to Order</a>
+          </div>
+        </div>
+
+        <div class="hours-card fade-in">
+          <h3>Opening Hours</h3>
+          <table class="hours-table">
+            <tr><td>Monday – Thursday</td><td>11:00 AM – 10:30 PM</td></tr>
+            <tr><td>Friday – Saturday</td><td>11:00 AM – 11:00 PM</td></tr>
+            <tr><td>Sunday</td><td>12:00 PM – 10:30 PM</td></tr>
+            <tr><td>Ramadan / Festive Hours</td><td>May vary — check WhatsApp</td></tr>
+          </table>
+          <p style="margin-top:16px;font-size:0.82rem;opacity:0.6;">Delivery available within 5 km radius. Free delivery above ₹300.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="nav-logo">Chennai Dosa Plaza</div>
+          <p class="footer-tagline">Delicious Multi-Cuisine Dining Experience. Serving you authentic flavors since day one.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram">📷</a>
+            <a href="#" aria-label="Facebook">📘</a>
+            <a href="#" aria-label="WhatsApp">💬</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <a href="index.html">Home</a>
+          <a href="menu.html">Menu</a>
+          <a href="#story">Our Story</a>
+          <a href="#location">Location & Hours</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Order</h4>
+          <a href="https://wa.me/918757196238?text=Hi%20Chennai%20Dosa%20Plaza%2C%20I%27d%20like%20to%20place%20an%20order" target="_blank" rel="noopener">WhatsApp Order</a>
+          <a href="tel:+918757196238">Call to Order</a>
+          <a href="menu.html">Full Menu</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <a href="tel:+918757196238">+91 87571 96238</a>
+          <a href="mailto:hello@chennaidosaplaza.com">hello@chennaidosaplaza.com</a>
+          <a href="#location">Near Gandhi Maidan, Patna</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2025 Chennai Dosa Plaza. All rights reserved.</span>
+        <span>FSSAI License No. 12345678901234 | Made with ❤️ in Bihar</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

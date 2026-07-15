@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Menu — Chennai Dosa Plaza</title>
+  <meta name="description" content="Explore the full Chennai Dosa Plaza menu — Indian favourites, Non-Veg specials, Combo Thalis, and more. Order directly on WhatsApp.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Announcement Bar -->
+  <div class="announcement-bar" role="banner" aria-label="Promotions">
+    <div class="announcement-track">
+      <span>🍽️ Now taking table bookings</span>
+      <span>🛵 Free delivery above ₹300</span>
+      <span>📞 Order directly on WhatsApp</span>
+      <span>🍽️ Now taking table bookings</span>
+      <span>🛵 Free delivery above ₹300</span>
+      <span>📞 Order directly on WhatsApp</span>
+      <span>🍽️ Now taking table bookings</span>
+      <span>🛵 Free delivery above ₹300</span>
+      <span>📞 Order directly on WhatsApp</span>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navbar" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">Chennai Dosa Plaza</a>
+
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="menu.html" class="active">Menu</a>
+        <a href="index.html#story">Our Story</a>
+        <a href="index.html#location">Contact</a>
+      </div>
+
+      <a href="tel:+918757196238" class="nav-phone" aria-label="Call us">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        +91 87571 96238
+      </a>
+
+      <button class="nav-mobile-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" role="navigation" aria-label="Mobile navigation">
+    <a href="index.html">Home</a>
+    <a href="menu.html" class="active">Menu</a>
+    <a href="index.html#story" onclick="closeMobileMenu()">Our Story</a>
+    <a href="index.html#location" onclick="closeMobileMenu()">Contact</a>
+    <a href="tel:+918757196238" class="mobile-menu-phone">📞 +91 87571 96238</a>
+  </div>
+
+  <!-- Menu Header -->
+  <section class="menu-hero">
+    <div class="container">
+      <span class="eyebrow">Our Menu</span>
+      <h1>What Are You Craving?</h1>
+      <p class="section-subtitle">Delicious Multi-Cuisine Dining Experience. Everything here is made fresh when you order — no frozen shortcuts, no premade gravies.</p>
+
+      <div class="filter-toggle" role="radiogroup" aria-label="Filter by dietary preference">
+        <button class="filter-btn active" data-filter="all" role="radio" aria-checked="true">All</button>
+        <button class="filter-btn" data-filter="veg" role="radio" aria-checked="false">🟢 Veg</button>
+        <button class="filter-btn" data-filter="nonveg" role="radio" aria-checked="false">🔴 Non-Veg</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Category Tabs -->
+  <div class="category-tabs-wrapper">
+    <div class="category-tabs" role="tablist" aria-label="Menu categories">
+      <button class="category-tab active" data-category="main-veg" role="tab" aria-selected="true">Indian Veg</button>
+      <button class="category-tab" data-category="non-veg" role="tab" aria-selected="false">Non-Veg Specialties</button>
+      <button class="category-tab" data-category="breads" role="tab" aria-selected="false">Roti & Paratha</button>
+      <button class="category-tab" data-category="dal-salad" role="tab" aria-selected="false">Dal & Salad</button>
+      <button class="category-tab" data-category="combo-thalis" role="tab" aria-selected="false">Combo Thalis</button>
+      <button class="category-tab" data-category="chinese" role="tab" aria-selected="false">Chinese</button>
+      <button class="category-tab" data-category="desserts" role="tab" aria-selected="false">Desserts</button>
+    </div>
+  </div>
+
+  <!-- Menu Items -->
+  <main class="container" style="padding-bottom:40px;">
+
+    <!-- MAIN COURSE INDIAN VEG -->
+    <section class="menu-category" id="main-course-veg" data-category="main-veg">
+      <div class="menu-category-header">
+        <span class="eyebrow">Classic Comfort</span>
+        <h2>Main Course Indian Veg</h2>
+        <p style="font-size: 0.85rem; opacity: 0.6; margin-top: 4px;">Authentic vegetarian delicacies prepared with fresh cottage cheese and seasonal vegetables.</p>
+      </div>
+      <div class="menu-items-grid">
+        <div class="menu-item" data-type="veg" data-name="Kadhai Paneer" data-price="199">
+          <div class="menu-item-img"><img src="https://kombai-assets.b-cdn.net/generated_assets/d9c5488f-0a34-419d-8553-9b1a4bd800c2/13f2338d235e46349c5e2f6c9a69fee7.jpg" alt="Kadhai Paneer" loading="lazy"></div>
+          <div class="menu-item-info">
+            <div class="menu-item-top"><span class="dish-type-dot veg"></span><span class="menu-item-name">Kadhai Paneer</span></div>
+            <p class="menu-item-desc">Paneer cubes cooked with bell peppers and freshly ground kadhai masala.</p>
+            <div class="menu-item-bottom"><span class="menu-item-price">₹199</span>
+              <div class="qty-stepper"><button class="qty-btn qty-minus">−</button><span class="qty-value">0</span><button class="qty-btn qty-plus">+</button></div>
+            </div>
+          </div>
+        </div>
+        <div class="menu-item" data-type="veg" data-name="Paneer Butter Masala" data-price="199">
+          <div class="menu-item-img"><img src="https://kombai-assets.b-cdn.net/generated_assets/d9c5488f-0a34-419d-8553-9b1a4bd800c2/13f2338d235e46349c5e2f6c9a69fee7.jpg" alt="Paneer Butter Masala" loading="lazy"></div>
+          <div class="menu-item-info">
+            <div class="menu-item-top"><span class="dish-type-dot veg"></span><span class="menu-item-name">Paneer Butter Masala</span></div>
+            <p class="menu-item-desc">Rich and creamy tomato-based gravy with soft paneer cubes — a customer favorite.</p>
+            <div class="menu-item-bottom"><span class="menu-item-price">₹199</span>
+              <div class="qty-stepper"><button class="qty-btn qty-minus">−</button><span class="qty-value">0</span><button class="qty-btn qty-plus">+</button></div>
+            </div>
+          </div>
+        </div>
+        <div class="menu-item" data-type="veg" data-name="Paneer Do Pyaza" data-price="199">
+          <div class="menu-item-img"><img src="https://kombai-assets.b-cdn.net/generated_assets/d9c5488f-0a34-419d-8553-9b1a4bd800c2/13f2338d235e46349c5e2f6c9a69fee7.jpg" alt="Paneer Do Pyaza" loading="lazy"></div>
+          <div class="menu-item-info">
+            <div class="menu-item-top"><span class="dish-type-dot veg"></span><span class="menu-item-name">Paneer Do Pyaza</span></div>
+            <p class="menu-item-desc">Paneer cubes cooked with onions added in two stages for a unique sweet-spicy flavor.</p>
+            <div class="menu-item-bottom"><span class="menu-item-price">₹199</span>
+              <div class="qty-stepper"><button class="qty-btn qty-minus">−</button><span class="qty-value">0</span><button class="qty-btn qty-plus">+</button></div>
+            </div>
+          </div>
+        </div>
+        <div class="menu-item" data-type="veg" data-name="Matar Paneer" data-price="199">
+          <div class="menu-item-img"><img src="https://kombai-assets.b-cdn.net/generated_assets/d9c5488f-0a34-419d-8553-9b1a4bd800c2/13f2338d235e46349c5e2f6c9a69fee7.jpg" alt="Matar Paneer" loading="lazy"></div>
+          <div class="menu-item-info">
+            <div class="menu-item-top"><span class="dish-type-dot veg"></span><span class="menu-item-name">Matar Paneer</span></div>
+            <p class="menu-item-desc">Classic combination of paneer and fresh green peas in a medium-spiced gravy.</p>
+            <div class="menu-item-bottom"><span class="menu-item-price">₹199</span>
+              <div class="qty-stepper"><button class="qty-btn qty-minus">−</button><span class="qty-value">0</span><button class="qty-btn qty-plus">+</button></div>
+            </div>
+          </div>
+        </div>
+        <div class="menu-item" data-type="veg" data-name="Mushroom Kadhai" data-price="199">
+          <div class="menu-item-img"><img src="https://kombai-assets.b-cdn.net/generated_assets/d9c5488f-0a34-419d-8553-9b1a4bd800c2/13f2338d235e46349c5e2f6c9a69fee7.jpg" alt="Mushroom Kadhai" loading="lazy"></div>
+          <div class="menu-item-info">
+            <div class="menu-item-top"><span class="dish-type-dot veg"></span><span class="menu-item-name">Mushroom Kadhai</span></div>
+            <p class="menu-item-desc">Fresh button mushrooms tossed with bell peppers and aromatic kadhai spices.</p>
+            <div class="menu-item-bottom"><span class="menu-item-price">₹199</span>
+              <div class="qty-stepper"><button class="qty-btn qty-minus">−</button><span class="qty-value">0</span><button class="qty-btn qty-plus">+</button></div>
+            </div>
+          </div>
+        </div>
+        <div class="menu-item" data-type="veg" data-name="Shahi Paneer" data-price="210">
+          <div class="menu-item-img"><img src="https://kombai-assets.b-cdn.net/generated_assets/d9c5488f-0a34-419d-8553-9b1a4bd800c2/13f2338d235e46349c5e2f6c9a69fee7.jpg" alt="Shahi Paneer" loading="lazy"></div>
+          <div class="menu-item-info">
+            <div class="menu-item-top"><span class="dish-type-dot veg"></span><span class="menu-item-name">Shahi Paneer</span></div>
+            <p class="menu-item-desc">Paneer in a royal, mildly sweet cashew and cream-based gravy.</p>
+            <div class="menu-item-bottom"><span class="menu-item-price">₹210</span>
+              <div class="qty-stepper"><button class="qty-btn qty-minus">−</button><span class="qty-value">0</span><button class="qty-btn qty-plus">+</button></div>
+            </div>
+          </div>
+        </div>
+        <div class="menu-item" data-type="veg" data-name="Paneer Handi" data-price="205">
+          <div class="menu-item-img"><img src="https://kombai-assets.b-cdn.net/generated_assets/d9c5488f-0a34-419d-8553-9b1a4bd800c2/13f2338d235e46349c5e2f6c9a69fee7.jpg" alt="Paneer Handi" loading="lazy"></div>
+          <div class="menu-item-info">
+            <div class="menu-item-top"><span class="dish-type-dot veg"></span><span class="menu-item-name">Paneer Handi</span></div>
+            <p class="menu-item-desc">Slow-cooked paneer in a rich and aromatic handi-style onion-tomato gravy.</p>
+            <div class="menu-item-bottom"><span class="menu-item-price">₹205</span>
+              <div class="qty-stepper"><button class="qty-btn qty-minus">−</button><span class="qty-value">0</span><button class="qty-btn qty-plus">+</button></div>
+            </div>
+          </div>
+        </div>
+        <div class="menu-item" data-type="veg" data-name="Mix Veg" data-price="180">
+          <div class="menu-item-img"><img src="https://kombai-assets.b-cdn.net/generated_assets/d9c5488f-0a34-419d-8553-9b1a4bd800c2/13f2338d235e46349c5e2f6c9a69fee7.jpg" alt="Mix Veg" loading="lazy"></div>
+          <div class="menu-item-info">
+            <div class="menu-item-top"><span class="dish-type-dot veg"></span><span class="menu-item-name">Mix Veg</span></div>
+            <p class="menu-item-desc">A healthy assortment of seasonal vegetables cooked with home-style spices.</p>
+            <div class="menu-item-bottom"><span class="menu-item-price">₹180</span>
+              <div class="qty-stepper"><button class="qty-btn qty-minus">−</button><span class="qty-value">0</span><button class="qty-btn qty-plus">+</button></div>
+            </div>
+          </div>
+        </div>
+        <div class="menu-item" data-type="veg" data-name="Aloo Jeera" data-price="170">
+          <div class="menu-item-img"><img src="https://kombai-assets.b-cdn.net/generated_assets/d9c5488f-0a34-419d-8553-9b1a4bd800c2/13f2338d235e46349c5e2f6c9a69fee7.jpg" alt="Aloo Jeera" loading="lazy"></div>
+          <div class="menu-item-info">
+            <div class="menu-item-top"><span class="dish-type-dot veg"></span><span class="menu-item-name">Aloo Jeera</span></div>
+            <p class="menu-item-desc">Diced potatoes tempered with roasted cumin seeds and fresh coriander.</p>
+            <div class="menu-item-bottom"><span class="menu-item-price">₹170</span>
+              <div class="qty-stepper"><button class="qty-btn qty-minus">−</button><span class="qty-value">0</span><button class="qty-btn qty-plus">+</button></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NON-VEG SPECIALITIES -->
+    <section class="menu-category" id="non-veg-specialities" data-category="non-veg">
+      <div class="menu-category-header">
+        <span class="eyebrow">Chef's Selection</span>
+        <h2>Non-Veg Specialties</h2>
+        <p style="font-size: 0.85rem; opacity: 0.6; margin-top: 4px;">Succulent meats and eggs cooked in rich, traditional Indian gravies and tandoors.</p>
+      </div>
+      <div class="menu-items-grid">
+        <div class="menu-item" data-type="nonveg" data-name="Chicken Chilli" data-price="200">
+          <div class="menu-item-img"><img src="https://kombai-assets.b-cdn.net/generated_assets/d9c5488f-0a34-419d-8553-9b1a4bd800c2/7f6226a4efd64fa1b8bf2ce2e8f1f6e0.jpg" alt="Chicken Chilli" loading="lazy"></div>
+          <div class="menu-item-info">
+            <div class="menu-item-top"><span class="dish-type-dot nonveg"></span><span class="menu-item-name">Chicken Chilli</span></div>
+            <p class="menu-item-desc">Crispy fried chicken pieces tossed in a tangy and spicy soy-based sauce.</p>
+            <div class="menu-item-bottom"><span class="menu-item-price">₹200</span>
+              <div class="qty-stepper"><button class="qty-btn qty-minus">−</button><span class="qty-value">0</span><button class="qty-btn qty-plus">+</button></div>
+            </div>
+          </div>
+        </div>
+        <div class="menu-item" data-type="nonveg" data-name="Chicken Lollipop (5 Pcs)" data-price="260">
+          <div class="menu-item-img"><img src="https://kombai-assets.b-cdn.net/generated_assets/d9c5488f-0a34-419d-8553-9b1a4bd800c2/7f6226a4efd64fa1b8bf2ce2e8f1f6e0.jpg" alt="Chicken Lollipop" loading="lazy"></div>
+          <div class="menu-item-info">
+            <div class="menu-item-top"><span class="dish-type-dot nonveg"></span><span class="menu-item-name">Chicken Lollipop (5 Pcs)</span></div>
+            <p class="menu-item-desc">Juicy chicken wings coated in a spiced batter, fried until golden and crisp.</p>
+            <div class="menu-item-bottom"><span class="menu-item-price">₹260</span>
+              <div class="qty-stepper"><button class="qty-btn qty-minus">−</button><span class="qty-value">0</span><button class="qty-btn qty-plus">+</button></div>
+            </div>
+          </div>
+        </div>
+        <div class="menu-item" data-type="nonveg" data-name="Chicken Hakka Noodles" data-price="180">
+          <div class="menu-item-img"><img src="https://kombai-assets.b-cdn.net/generated_assets/d9c5488f-0a34-419d-8553-9b1a4bd800c2/f14f750d575f49e2b35d82e6979a41db.jpg" alt="Chicken Hakka Noodles" loading="lazy"></div>
+          <div class="menu-item-info">
+            <div class="menu-item-top"><span class="dish-type-dot nonveg"></span><span class="menu-item-name">Chicken Hakka Noodles</span></div>
+            <p class="menu-item-desc">Indo-Chinese style wok-tossed noodles with chicken, egg, and fresh vegetables.</p>
+            <div class="menu-item-bottom"><span class="menu-item-price">₹180</span>
+              <div class="qty-stepper"><button class="qty-btn qty-minus">−</button><span class="qty-value">0</span><button class="qty-btn qty-plus">+</button></div>
+            </div>
+          </div>
+        </div>
+        <div class="menu-item" data-type="nonveg" data-name="Egg Hakka Noodles" data-price="170">
+          <div class="menu-item-img"><img src="https://kombai-assets.b-cdn.net/generated_assets/d9c5488f-0a34-419d-8553-9b1a4bd800c2/f14f750d575f49e2b35d82e6979a41db.jpg" alt="Egg Hakka Noodles" loading="lazy"></div>
+          <div class="menu-item-info">
+            <div class="menu-item-top"><span class="dish-type-dot nonveg"></span><span class="menu-item-name">Egg Hakka Noodles</span></div>
+            <p class="menu-item-desc">Savory noodles stir-fried with scrambled eggs and crunchy seasonal vegetables.</p>
+            <div class="menu-item-bottom"><span class="menu-item-price">₹170</span>
+              <div class="qty-stepper"><button class="qty-btn qty-minus">−</button><span class="qty-value">0</span><button class="qty-btn qty-plus">+</button></div>
+            </div>
+          </div>
+        </div>
+        <div class="menu-item" data-type="nonveg" data-name="Chicken Fried Rice" data-price="199">
+          <div class="menu-item-img"><img src="https://kombai-assets.b-cdn.net/generated_assets/d9c5488f-0a34-419d-8553-9b1a4bd800c2/f14f750d575f49e2b35d82e6979a41db.jpg" alt="Chicken Fried Rice" loading="lazy"></div>
+          <div class="menu-item-info">
+            <div class="menu-item-top"><span class="dish-type-dot nonveg"></span><span class="menu-item-name">Chicken Fried Rice</span></div>
+            <p class="menu-item-desc">Fragrant basmati rice tossed with diced chicken, egg, and authentic Chinese spices.</p>
+            <div class="menu-item-bottom"><span class="menu-item-price">₹199</span>
+              <div class="qty-stepper"><button class="qty-btn qty-minus">−</button><span class="qty-value">0</span><button class="qty-btn qty-plus">+</button></div>
+            </div>
+          </div>
+        </div>
+        <div class="menu-item" data-type="nonveg" data-name="Egg Fried Rice" data-price="170">
+          <div class="menu-item-img"><img src="https://kombai-assets.b-cdn.net/generated_assets/d9c5488f-0a34-419d-8553-9b1a4bd800c2/f14f750d575f49e2b35d82e6979a41db.jpg" alt="Egg Fried Rice" loading="lazy"></div>
+          <div class="menu-item-info">
+            <div class="menu-item-top"><span class="dish-type-dot nonveg"></span><span class="menu-item-name">Egg Fried Rice</span></div>
+            <p class="menu-item-desc">Classic fried rice with egg, soy sauce, and spring onions.</p>
+            <div class="menu-item-bottom"><span class="menu-item-price">₹170</span>
+              <div class="qty-stepper"><button class="qty-btn qty-minus">−</button><span class="qty-value">0</span><button class="qty-btn qty-plus">+</button></div>
+            </div>
+          </div>
+        </div>
+        <div class="menu-item" data-type="nonveg" data-name="Chicken Biryani" data-price="250">
+          <div class="menu-item-img"><img src="https://kombai-assets.b-cdn.net/generated_assets/d9c5488f-0a34-419d-8553-9b1a4bd800c2/fd0784e8499f4a0f8af295bc76e5e17a.jpg" alt="Chicken Biryani" loading="lazy"></div>
+          <div class="menu-item-info">
+            <div class="menu-item-top"><span class="dish-type-dot nonveg"></span><span class="menu-item-name">Chicken Biryani</span></div>
+            <p class="menu-item-desc">Dum-style aromatic basmati layered with tender chicken, saffron, and caramelised onions.</p>
+            <div class="menu-item-bottom"><span class="menu-item-price">₹250</span>
+              <div class="qty-stepper"><button class="qty-btn qty-minus">−</button><span class="qty-value">0</span><button class="qty-btn qty-plus">+</button></div>
+            </div>
+          </div>
+        </div>
+        <div class="menu-item" data-type="nonveg" data-name="Mutton Biryani" data-price="280">
+          <div class="menu-item-img"><img src="https://kombai-assets.b-cdn.net/generated_assets/d9c5488f-0a34-419d-8553-9b1a4bd800c2/fd0784e8499f4a0f8af295bc76e5e17a.jpg" alt="Mutton Biryani" loading="lazy"></div>
+          <div class="menu-item-info">
+            <div class="menu-item-top"><span class="dish-type-dot nonveg"></span><span class="menu-item-name">Mutton Biryani</span></div>
+            <p class="menu-item-desc">Rich and flavorful basmati rice cooked with succulent pieces of spiced mutton.</p>
+            <div class="menu-item-bottom"><span class="menu-item-price">₹280</span>
+              <div class="qty-stepper"><button class="qty-btn qty-minus">−</button><span class="qty-value">0</span><button class="qty-btn qty-plus">+</button></div>
+            </div>
+          </div>
+        </div>
+        <div class="menu-item" data-type="nonveg" data-name="Chicken Curry" data-price="250">
+          <div class="menu-item-img"><img src="https://kombai-assets.b-cdn.net/generated_assets/d9c5488f-0a34-419d-8553-9b1a4bd800c2/8c9bd0806ecd495d9c62640752955360.jpg" alt="Chicken Curry" loading="lazy"></div>
+          <div class="menu-item-info">
+            <div class="menu-item-top"><span class="dish-type-dot nonveg"></span><span class="menu-item-name">Chicken Curry</span></div>
+            <p class="menu-item-desc">Traditional home-style chicken curry with bone-in pieces slow-cooked in a spiced onion gravy.</p>
+            <div class="menu-item-bottom"><span class="menu-item-price">₹250</span>
+              <div class="qty-stepper"><button class="qty-btn qty-minus">−</button><span class="qty-value">0</span><button class="qty-btn qty-plus">+</button></div>
+            </div>
+          </div>
+        </div>
+        <div class="menu-item" data-type="nonveg" data-name="Kadhai Chicken" data-price="260">
+          <div class="menu-item-img"><img src="https://kombai-assets.b-cdn.net/generated_assets/d9c5488f-0a34-419d-8553-9b1a4bd800c2/8c9bd0806ecd495d9c62640752955360.jpg" alt="Kadhai Chicken" loading="lazy"></div>
+          <div class="menu-item-info">
+            <div class="menu-item-top"><span class="dish-type-dot nonveg"></span><span class="menu-item-name">Kadhai Chicken</span></div>
+            <p class="menu-item-desc">Tender chicken pieces cooked with bell peppers and freshly ground kadhai masala.</p>
+            <div class="menu-item-bottom"><span class="menu-item-price">₹260</span>
+              <div class="qty-stepper"><button class="qty-btn qty-minus">−</button><span class="qty-value">0</span><button class="qty-btn qty-plus">+</button></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ROTI & PARATHA -->
+    <section class="menu-category" id="roti-paratha" data-category="breads">
+      <div class="menu-category-header">
+        <span class="eyebrow">Fresh Breads</span>
+        <h2>Roti & Paratha</h2>
+        <p style="font-size: 0.85rem; opacity: 0.6; margin-top: 4px;">Hand-rolled flatbreads baked fresh in our traditional tandoor.</p>
+      </div>
+      <div class="menu-items-grid">
+        <div class="menu-item" data-type="veg" data-name="Plain Roti" data-price="10">
+          <div class="menu-item-img"><img src="https://kombai-assets.b-cdn.net/generated_assets/d9c5488f-0a34-419d-8553-9b1a4bd800c2/6c82a82913794fe78f0845752b651066.jpg" alt="Plain Roti" loading="lazy"></div>
+          <div class="menu-item-info">
+            <div class="menu-item-top"><span class="dish-type-dot veg"></span><span class="menu-item-name">Plain Roti</span></div>
+            <p class="menu-item-desc">Classic whole wheat flatbread baked in a traditional clay oven (tandoor).</p>
+            <div class="menu-item-bottom"><span class="menu-item-price">₹10</span>
+              <div class="qty-stepper"><button class="qty-btn qty-minus">−</button><span class="qty-value">0</span><button class="qty-btn qty-plus">+</button></div>
+            </div>
+          </div>
+        </div>
+        <div class="menu-item" data-type="veg" data-name="Butter Roti" data-price="15">
+          <div class="menu-item-img"><img src="https://kombai-assets.b-cdn.net/generated_assets/d9c5488f-0a34-419d-8553-9b1a4bd800c2/6c82a82913794fe78f0845752b651066.jpg" alt="Butter Roti" loading="lazy"></div>
+          <div class="menu-item-info">
+            <div class="menu-item-top"><span class="dish-type-dot veg"></span><span class="menu-item-name">Butter Roti</span></div>
+            <p class="menu-item-desc">Soft whole wheat roti brushed with a generous dollop of fresh butter.</p>
+            <div class="menu-item-bottom"><span class="menu-item-price">₹15</span>
+              <div class="qty-stepper"><button class="qty-btn qty-minus">−</button><span class="qty-value">0</span><button class="qty-btn qty-plus">+</button></div>
+            </div>
+          </div>
+        </div>
+        <div class="menu-item" data-type="veg" data-name="Ghee Roti" data-price="20">
+          <div class="menu-item-img"><img src="https://kombai-assets.b-cdn.net/generated_assets/d9c5488f-0a34-419d-8553-9b1a4bd800c2/6c82a82913794fe78f0845752b651066.jpg" alt="Ghee Roti" loading="lazy"></div>
+          <div class="menu-item-info">
+            <div class="menu-item-top"><span class="dish-type-dot veg"></span><span class="menu-item-name">Ghee Roti</span></div>
+            <p class="menu-item-desc">Crisp tandoori roti flavored with pure clarified butter (ghee).</p>
+            <div class="menu-item-bottom"><span class="menu-item-price">₹20</span>
+              <div class="qty-stepper"><button class="qty-btn qty-minus">−</button><span class="qty-value">0</span><button class="qty-btn qty-plus">+</button></div>
+            </div>
+          </div>
+        </div>
+        <div class="menu-item" data-type="veg" data-name="Aloo Paratha" data-price="40">
+          <div class="menu-item-img"><img src="https://kombai-assets.b-cdn.net/generated_assets/d9c5488f-0a34-419d-8553-9b1a4bd800c2/8c66262cc2154376b8b79fe9c23c1753.jpg" alt="Aloo Paratha" loading="lazy"></div>
+          <div class="menu-item-info">
+            <div class="menu-item-top"><span class="dish-type-dot veg"></span><span class="menu-item-name">Aloo Paratha</span></div>
+            <p class="menu-item-desc">Stuffed flatbread with spiced mashed potatoes, served with pickle or butter.</p>
+            <div class="menu-item-bottom"><span class="menu-item-price">₹40</span>
+              <div class="qty-stepper"><button class="qty-btn qty-minus">−</button><span class="qty-value">0</span><button class="qty-btn qty-plus">+</button></div>
+            </div>
+          </div>
+        </div>
+        <div class="menu-item" data-type="veg" data-name="Paneer Paratha" data-price="60">
+          <div class="menu-item-img"><img src="https://kombai-assets.b-cdn.net/generated_assets/d9c5488f-0a34-419d-8553-9b1a4bd800c2/8c66262cc2154376b8b79fe9c23c1753.jpg" alt="Paneer Paratha" loading="lazy"></div>
+          <div class="menu-item-info">
+            <div class="menu-item-top"><span class="dish-type-dot veg"></span><span class="menu-item-name">Paneer Paratha</span></div>
+            <p class="menu-item-desc">Healthy whole wheat flatbread stuffed with spiced grated cottage cheese.</p>
+            <div class="menu-item-bottom"><span class="menu-item-price">₹60</span>
+              <div class="qty-stepper"><button class="qty-btn qty-minus">−</button><span class="qty-value">0</span><button class="qty-btn qty-plus">+</button></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DAL & SALAD -->
+    <section class="menu-category" id="dal-salad" data-category="dal-salad">
+      <div class="menu-category-header">
+        <span class="eyebrow">Sides</span>
+        <h2>Dal & Salad</h2>
+        <p style="font-size: 0.85rem; opacity: 0.6; margin-top: 4px;">Wholesome lentils and fresh garden salads to complete your meal.</p>
+      </div>
+      <div class="menu-items-grid">
+        <div class="menu-item" data-type="veg" data-name="Dal Fry" data-price="100">
+          <div class="menu-item-img"><img src="https://kombai-assets.b-cdn.net/generated_assets/d9c5488f-0a34-419d-8553-9b1a4bd800c2/637be5557bd6442c86beeb9826393f62.jpg" alt="Dal Fry" loading="lazy"></div>
+          <div class="menu-item-info">
+            <div class="menu-item-top"><span class="dish-type-dot veg"></span><span class="menu-item-name">Dal Fry</span></div>
+            <p class="menu-item-desc">Yellow lentils tempered with fried onions, garlic, and aromatic spices.</p>
+            <div class="menu-item-bottom"><span class="menu-item-price">₹100</span>
+              <div class="qty-stepper"><button class="qty-btn qty-minus">−</button><span class="qty-value">0</span><button class="qty-btn qty-plus">+</button></div>
+            </div>
+          </div>
+        </div>
+        <div class="menu-item" data-type="veg" data-name="Dal Tadka" data-price="110">
+          <div class="menu-item-img"><img src="https://kombai-assets.b-cdn.net/generated_assets/d9c5488f-0a34-419d-8553-9b1a4bd800c2/637be5557bd6442c86beeb9826393f62.jpg" alt="Dal Tadka" loading="lazy"></div>
+          <div class="menu-item-info">
+            <div class="menu-item-top"><span class="dish-type-dot veg"></span><span class="menu-item-name">Dal Tadka</span></div>
+            <p class="menu-item-desc">Hearty yellow lentils with a double tempering of cumin, dry red chilies, and ghee.</p>
+            <div class="menu-item-bottom"><span class="menu-item-price">₹110</span>
+              <div class="qty-stepper"><button class="qty-btn qty-minus">−</button><span class="qty-value">0</span><button class="qty-btn qty-plus">+</button></div>
+            </div>
+          </div>
+        </div>
+        <div class="menu-item" data-type="veg" data-name="Small Salad" data-price="30">
+          <div class="menu-item-info">
+            <div class="menu-item-top"><span class="dish-type-dot veg"></span><span class="menu-item-name">Small Salad</span></div>
+            <p class="menu-item-desc">Freshly sliced seasonal vegetables tossed with lime and chaat masala.</p>
+            <div class="menu-item-bottom"><span class="menu-item-price">₹30</span>
+              <div class="qty-stepper"><button class="qty-btn qty-minus">−</button><span class="qty-value">0</span><button class="qty-btn qty-plus">+</button></div>
+            </div>
+          </div>
+        </div>
+        <div class="menu-item" data-type="veg" data-name="Large Salad" data-price="50">
+          <div class="menu-item-info">
+            <div class="menu-item-top"><span class="dish-type-dot veg"></span><span class="menu-item-name">Large Salad</span></div>
+            <p class="menu-item-desc">A generous portion of fresh, crisp seasonal vegetable salad.</p>
+            <div class="menu-item-bottom"><span class="menu-item-price">₹50</span>
+              <div class="qty-stepper"><button class="qty-btn qty-minus">−</button><span class="qty-value">0</span><button class="qty-btn qty-plus">+</button></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMBO THALI SPECIALS -->
+    <section class="menu-category" id="combo-thalis" data-category="combo-thalis">
+      <div class="menu-category-header">
+        <span class="eyebrow">Full Meals</span>
+        <h2>Combo Thali Specials</h2>
+        <p style="font-size: 0.85rem; opacity: 0.6; margin-top: 4px;">Complete, satisfying thalis served with dal, rice, roti, and traditional accompaniments.</p>
+      </div>
+      <div class="menu-items-grid">
+        <div class="menu-item" data-type="veg" data-name="Veg Thali" data-price="100">
+          <div class="menu-item-img"><img src="https://kombai-assets.b-cdn.net/generated_assets/d9c5488f-0a34-419d-8553-9b1a4bd800c2/d3a1273d099843f2bff438c35a0c405c.jpg" alt="Veg Thali" loading="lazy"></div>
+          <div class="menu-item-info">
+            <div class="menu-item-top"><span class="dish-type-dot veg"></span><span class="menu-item-name">Veg Thali</span></div>
+            <p class="menu-item-desc">A complete balanced meal with dal, seasonal veg, choice of roti or rice, and salad.</p>
+            <div class="menu-item-bottom"><span class="menu-item-price">₹100</span>
+              <div class="qty-stepper"><button class="qty-btn qty-minus">−</button><span class="qty-value">0</span><button class="qty-btn qty-plus">+</button></div>
+            </div>
+          </div>
+        </div>
+        <div class="menu-item" data-type="nonveg" data-name="Anda Chawal (Egg Rice)" data-price="120">
+          <div class="menu-item-info">
+            <div class="menu-item-top"><span class="dish-type-dot nonveg"></span><span class="menu-item-name">Anda Chawal (Egg Rice)</span></div>
+            <p class="menu-item-desc">Simple yet satisfying combo of egg curry served with a generous portion of rice.</p>
+            <div class="menu-item-bottom"><span class="menu-item-price">₹120</span>
+              <div class="qty-stepper"><button class="qty-btn qty-minus">−</button><span class="qty-value">0</span><button class="qty-btn qty-plus">+</button></div>
+            </div>
+          </div>
+        </div>
+        <div class="menu-item" data-type="nonveg" data-name="Chicken Thali" data-price="130">
+          <div class="menu-item-img"><img src="https://kombai-assets.b-cdn.net/generated_assets/d9c5488f-0a34-419d-8553-9b1a4bd800c2/d3a1273d099843f2bff438c35a0c405c.jpg" alt="Chicken Thali" loading="lazy"></div>
+          <div class="menu-item-info">
+            <div class="menu-item-top"><span class="dish-type-dot nonveg"></span><span class="menu-item-name">Chicken Thali</span></div>
+            <p class="menu-item-desc">Hearty meal featuring chicken curry, dal, rice, roti, and traditional accompaniments.</p>
+            <div class="menu-item-bottom"><span class="menu-item-price">₹130</span>
+              <div class="qty-stepper"><button class="qty-btn qty-minus">−</button><span class="qty-value">0</span><button class="qty-btn qty-plus">+</button></div>
+            </div>
+          </div>
+        </div>
+        <div class="menu-item" data-type="nonveg" data-name="Mutton Thali" data-price="170">
+          <div class="menu-item-img"><img src="https://kombai-assets.b-cdn.net/generated_assets/d9c5488f-0a34-419d-8553-9b1a4bd800c2/d3a1273d099843f2bff438c35a0c405c.jpg" alt="Mutton Thali" loading="lazy"></div>
+          <div class="menu-item-info">
+            <div class="menu-item-top"><span class="dish-type-dot nonveg"></span><span class="menu-item-name">Mutton Thali</span></div>
+            <p class="menu-item-desc">Premium non-veg thali with succulent mutton curry, dal, choice of bread, and rice.</p>
+            <div class="menu-item-bottom"><span class="menu-item-price">₹170</span>
+              <div class="qty-stepper"><button class="qty-btn qty-minus">−</button><span class="qty-value">0</span><button class="qty-btn qty-plus">+</button></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHINESE -->
+    <section class="menu-category" id="chinese" data-category="chinese">
+      <div class="menu-category-header">
+        <span class="eyebrow">Fusion</span>
+        <h2>Chinese Favorites</h2>
+        <p style="font-size: 0.85rem; opacity: 0.6; margin-top: 4px;">A spicy Indo-Chinese fusion of flavors that hits the spot every time.</p>
+      </div>
+      <div class="menu-items-grid">
+        <div class="menu-item" data-type="veg" data-name="Veg Manchurian Dry" data-price="160">
+          <div class="menu-item-img"><img src="https://kombai-assets.b-cdn.net/generated_assets/d9c5488f-0a34-419d-8553-9b1a4bd800c2/f14f750d575f49e2b35d82e6979a41db.jpg" alt="Veg Manchurian" loading="lazy"></div>
+          <div class="menu-item-info">
+            <div class="menu-item-top"><span class="dish-type-dot veg"></span><span class="menu-item-name">Veg Manchurian Dry</span></div>
+            <p class="menu-item-desc">Crispy vegetable dumplings tossed in a tangy and savory manchurian sauce.</p>
+            <div class="menu-item-bottom"><span class="menu-item-price">₹160</span>
+              <div class="qty-stepper"><button class="qty-btn qty-minus">−</button><span class="qty-value">0</span><button class="qty-btn qty-plus">+</button></div>
+            </div>
+          </div>
+        </div>
+        <div class="menu-item" data-type="veg" data-name="Chilli Paneer" data-price="180">
+          <div class="menu-item-img"><img src="https://kombai-assets.b-cdn.net/generated_assets/d9c5488f-0a34-419d-8553-9b1a4bd800c2/f14f750d575f49e2b35d82e6979a41db.jpg" alt="Chilli Paneer" loading="lazy"></div>
+          <div class="menu-item-info">
+            <div class="menu-item-top"><span class="dish-type-dot veg"></span><span class="menu-item-name">Chilli Paneer</span></div>
+            <p class="menu-item-desc">Paneer cubes tossed with bell peppers and onions in a spicy Chinese sauce.</p>
+            <div class="menu-item-bottom"><span class="menu-item-price">₹180</span>
+              <div class="qty-stepper"><button class="qty-btn qty-minus">−</button><span class="qty-value">0</span><button class="qty-btn qty-plus">+</button></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DESSERTS -->
+    <section class="menu-category" id="desserts" data-category="desserts">
+      <div class="menu-category-header">
+        <span class="eyebrow">Sweet Endings</span>
+        <h2>Desserts</h2>
+        <p style="font-size: 0.85rem; opacity: 0.6; margin-top: 4px;">Traditional Indian sweets to perfectly conclude your dining experience.</p>
+      </div>
+      <div class="menu-items-grid">
+        <div class="menu-item" data-type="veg" data-name="Gulab Jamun (2 pcs)" data-price="80">
+          <div class="menu-item-img"><img src="https://kombai-assets.b-cdn.net/generated_assets/d9c5488f-0a34-419d-8553-9b1a4bd800c2/bc14e6d612f445da8977f624ab908aa4.jpg" alt="Gulab Jamun" loading="lazy"></div>
+          <div class="menu-item-info">
+            <div class="menu-item-top"><span class="dish-type-dot veg"></span><span class="menu-item-name">Gulab Jamun (2 pcs)</span></div>
+            <p class="menu-item-desc">Warm, melt-in-your-mouth milk dumplings soaked in rose-flavored sugar syrup.</p>
+            <div class="menu-item-bottom"><span class="menu-item-price">₹80</span>
+              <div class="qty-stepper"><button class="qty-btn qty-minus">−</button><span class="qty-value">0</span><button class="qty-btn qty-plus">+</button></div>
+            </div>
+          </div>
+        </div>
+        <div class="menu-item" data-type="veg" data-name="Rasgulla (2 pcs)" data-price="70">
+          <div class="menu-item-img"><img src="https://kombai-assets.b-cdn.net/generated_assets/d9c5488f-0a34-419d-8553-9b1a4bd800c2/bc14e6d612f445da8977f624ab908aa4.jpg" alt="Rasgulla" loading="lazy"></div>
+          <div class="menu-item-info">
+            <div class="menu-item-top"><span class="dish-type-dot veg"></span><span class="menu-item-name">Rasgulla (2 pcs)</span></div>
+            <p class="menu-item-desc">Spongy cottage cheese balls in a light sugar syrup — refreshing and sweet.</p>
+            <div class="menu-item-bottom"><span class="menu-item-price">₹70</span>
+              <div class="qty-stepper"><button class="qty-btn qty-minus">−</button><span class="qty-value">0</span><button class="qty-btn qty-plus">+</button></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Sticky Order Bar (hidden by default) -->
+  <div class="order-bar" id="orderBar" role="status" aria-live="polite">
+    <div class="order-bar-info">
+      <span class="order-bar-count"><span id="orderCount">0</span> items in your order</span>
+      <span class="order-bar-total">₹<span id="orderTotal">0</span></span>
+    </div>
+    <a href="#" class="order-bar-btn" id="orderWhatsApp" target="_blank" rel="noopener">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      Order on WhatsApp
+    </a>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="nav-logo">Chennai Dosa Plaza</div>
+          <p class="footer-tagline">Delicious Multi-Cuisine Dining Experience. Serving you authentic flavors since day one.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram">📷</a>
+            <a href="#" aria-label="Facebook">📘</a>
+            <a href="#" aria-label="WhatsApp">💬</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <a href="index.html">Home</a>
+          <a href="menu.html">Menu</a>
+          <a href="index.html#story">Our Story</a>
+          <a href="index.html#location">Location & Hours</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Order</h4>
+          <a href="https://wa.me/918757196238?text=Hi%20Chennai%20Dosa%20Plaza%2C%20I%27d%20like%20to%20place%20an%20order" target="_blank" rel="noopener">WhatsApp Order</a>
+          <a href="tel:+918757196238">Call to Order</a>
+          <a href="menu.html">Full Menu</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <a href="tel:+918757196238">+91 87571 96238</a>
+          <a href="mailto:hello@chennaidosaplaza.com">hello@chennaidosaplaza.com</a>
+          <a href="index.html#location">Near Gandhi Maidan, Patna</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2025 Chennai Dosa Plaza. All rights reserved.</span>
+        <span>FSSAI License No. 12345678901234 | Made with ❤️ in Bihar</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
